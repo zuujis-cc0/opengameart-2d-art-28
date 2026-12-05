@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 15.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="flash0.ai" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="200px" height="200px" viewBox="0 0 200 200" style="enable-background:new 0 0 200 200;" xml:space="preserve">
+<symbol  id="frame" viewBox="-0.013 -99.994 100 100">
+	<g id="Layer_1_2_">
+		<polygon style="fill-rule:evenodd;clip-rule:evenodd;fill:#000033;" points="-0.013,0.006 99.987,0.006 99.987,-99.994 
+			-0.013,-99.994 		"/>
+	</g>
+</symbol>
+<symbol  id="maincontainer_x5F_mc_" viewBox="-50.013 0.006 100 100">
+	<g id="Layer_1_4_">
+		
+			<use xlink:href="#frame"  width="100" height="100" x="-0.013" y="-99.994" transform="matrix(1 0 0 1 -50 100)" style="overflow:visible;"/>
+		<g>
+			
+				<image style="overflow:visible;" width="86" height="86" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFYAAABWCAYAAABVVmH3AAAACXBIWXMAAAsSAAALEgHS3X78AAAA
+GXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAW1JREFUeNrs3bFKA0EUBdDdZSMW
+ChJ7e/0Ba7/cf7Awvb0SUEGMJL4lb5JNLHQ0dufCZSDbHYYh3W2bbdq9U+qyGp8FsYv20eM8O05V
+WUY/om95LvvEHc7z6EV0Gj1yc6tu6nv0KfoQfYwu+vx4nKg30avoCdgq2JfoffQ2+lpgxzf2Mnod
+PfMcVD0D8wS+S8u2H72xk+hpok7BVsE2aTcpbv3ev4I2P3Rgq9KN/DY/yD9JC1iwYBGABStgwYIV
+sGDBCliwYAUsWLACFixYAQsWrIAFC1bAggUrYMGCFbBgwQpYsGAFLFiwAhYsWAELFqyABQtWwIIF
+K2DBghWwYMEKWLBgBSxYsAIWLFgBCxasHCLj5Y5VdtlsZz7k+xSv4rcDO3xYRJ+b9SCN21wHO0+7
+RbmUfSoP417DDtWsWe+lmJ36ecrs1CwNB8tVGZ4ZVn0Mpf0e9stQmmm/wz0HO9N+41tpjPLvN3dz
+fgowAL+qQJ5ZN/1mAAAAAElFTkSuQmCC" transform="matrix(1 0 0 -1 -43 92)">
+			</image>
+			<g>
+				
+					<use xlink:href="#matte"  width="100" height="100" y="-100" transform="matrix(0.8 0 0 0.8 -40 90)" style="overflow:visible;"/>
+			</g>
+		</g>
+	</g>
+</symbol>
+<symbol  id="matte" viewBox="0 -100 100 100">
+	<g id="Layer_1_3_">
+		<polygon style="fill-rule:evenodd;clip-rule:evenodd;fill:#FFF9F5;" points="100,0 100,-100 0,-100 0,0 		"/>
+	</g>
+</symbol>
+<use xlink:href="#maincontainer_x5F_mc_"  width="100" height="100" id="maincontainer_x5F_mc" x="-50.013" y="0.006" transform="matrix(1 0 0 -1 100 200)" style="overflow:visible;"/>
+</svg>

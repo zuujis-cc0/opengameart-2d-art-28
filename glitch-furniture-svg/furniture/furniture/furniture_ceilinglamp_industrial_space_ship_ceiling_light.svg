@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 15.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="269.45px" height="44.5px" viewBox="0 0 269.45 44.5" style="enable-background:new 0 0 269.45 44.5;" xml:space="preserve"
+	>
+<symbol  id="flash0.ai_x5F_1_x2F_octopus_x2F__x3C_Path_x3E__x5F_1" viewBox="0 -10.15 26.3 10.15">
+	<g id="Layer_1_3_">
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#4F4F4F;" d="M0-6.45C0-4.683,1.283-3.167,3.85-1.9
+			C6.417-0.633,9.517,0,13.15,0s6.733-0.633,9.3-1.9c2.566-1.267,3.85-2.783,3.85-4.55c0-1.633-1.283-2.7-3.85-3.2
+			c-1.633-0.333-4.717-0.5-9.25-0.5c-4.534,0-7.65,0.167-9.35,0.5C1.283-9.15,0-8.083,0-6.45z"/>
+	</g>
+</symbol>
+<symbol  id="flash0.ai_x5F_1_x2F_octopus_x2F_Shadow" viewBox="6.45 -16.779 66.45 17.25">
+	<g id="Layer_1_2_">
+		
+			<radialGradient id="SVGID_1_" cx="39.6748" cy="-9.1499" r="24.8804" gradientTransform="matrix(1 0 0 -0.3627 0 -11.5015)" gradientUnits="userSpaceOnUse">
+			<stop  offset="0" style="stop-color:#001F20;stop-opacity:0.851"/>
+			<stop  offset="0.8745" style="stop-color:#231F20;stop-opacity:0"/>
+		</radialGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_1_);" d="M63.2-14.307c-6.5-1.648-14.333-2.472-23.5-2.472
+			c-9.2,0-17.034,0.824-23.5,2.472c-6.5,1.686-9.75,3.728-9.75,6.125c0,2.322,3.25,4.345,9.75,6.068
+			c6.466,1.723,14.3,2.584,23.5,2.584c9.2,0,17.033-0.861,23.5-2.584c6.466-1.723,9.7-3.746,9.7-6.068
+			C72.9-10.58,69.667-12.621,63.2-14.307z"/>
+	</g>
+</symbol>
+<symbol  id="price_x5F_tag_x5F_pt_x5F_mc_1_">
+	<g id="Layer_1_4_">
+	</g>
+</symbol>
+<g id="Layer_2">
+	<g>
+		
+			<use xlink:href="#flash0.ai_x5F_1_x2F_octopus_x2F_Shadow"  width="66.45" height="17.25" x="6.45" y="-16.779" transform="matrix(-4.0549 0.0028 7.175058e-004 1.0381 295.5996 52.7998)" style="overflow:visible;opacity:0.75;enable-background:new    ;"/>
+		
+			<use xlink:href="#flash0.ai_x5F_1_x2F_octopus_x2F__x3C_Path_x3E__x5F_1"  width="26.3" height="10.15" y="-10.15" transform="matrix(-5.1434 0.0041 7.822179e-004 0.9833 205.7002 49.9004)" style="overflow:visible;opacity:0.1992;enable-background:new    ;"/>
+	</g>
+</g>
+<g id="ceiling_lights">
+	<g>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#2B3C40;" d="M199,67.35c0,2.767-1.25,5.134-3.75,7.101
+			c-2.467,1.967-5.467,2.95-9,2.95H85.4c-3.5,0-6.483-0.983-8.95-2.95c-2.5-1.967-3.75-4.334-3.75-7.101V58.15
+			c0-2.767,1.25-5.134,3.75-7.101c2.466-1.967,5.45-2.95,8.95-2.95h100.85c3.533,0,6.533,0.983,9,2.95
+			c2.5,1.967,3.75,4.334,3.75,7.101V67.35z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#33484D;" d="M198.7,63.5l0.1,5.55c-0.767,1.3-4.1,2.55-10,3.75
+			c-11.767,2.4-30.467,3.384-56.1,2.95c-7.5-0.134-19.633-1.033-36.4-2.7L73.35,70.6l-0.65-4.1v-3.05c3-0.033,26.167-0.267,69.5-0.7
+			C163.366,62.583,182.2,62.833,198.7,63.5z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#3A5159;" d="M198.7,63.05l0.1,2.601c-0.767,0.6-4.1,1.183-10,1.75
+			c-11.767,1.1-30.467,1.55-56.1,1.35c-7.5-0.033-19.633-0.45-36.4-1.25l-22.95-1.15L72.7,64.45v-1.4
+			c9.966-0.1,33.133-0.217,69.5-0.35C163.366,62.634,182.2,62.75,198.7,63.05z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#2B3C40;" d="M198.8,69.05c-0.5,2.4-1.934,4.384-4.3,5.95
+			c-2.366,1.6-5.116,2.4-8.25,2.4H85.4c-2.767,0-5.267-0.634-7.5-1.9c-2.167-1.267-3.683-2.9-4.55-4.9
+			c1.367,0.334,6.05,0.551,14.05,0.65c8.1,0.066,22.784,0.066,44.05,0c14.066-0.066,29.899-0.033,47.5,0.1
+			C189.95,71.283,196.566,70.517,198.8,69.05z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#202D30;" d="M198.05,71.15c-0.967,1.866-2.5,3.366-4.6,4.5
+			c-2.167,1.166-4.566,1.75-7.2,1.75H85.4c-2.133,0-4.133-0.4-6-1.2c-1.833-0.767-3.333-1.834-4.5-3.2
+			c4.633,0.5,24.9,0.75,60.8,0.75c26.633,0,43.166-0.134,49.6-0.4C191.333,73.083,195.583,72.35,198.05,71.15z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#202D30;" d="M188,76.45c0,0.3-1.017,0.55-3.05,0.75s-4.517,0.3-7.45,0.3
+			h-83c-2.933,0-5.4-0.1-7.4-0.3C85.033,77,84,76.75,84,76.45v-0.9c0-0.267,1.033-0.5,3.1-0.7c2.033-0.199,4.5-0.3,7.4-0.3h83
+			c2.9,0,5.384,0.101,7.45,0.3c2.033,0.2,3.05,0.434,3.05,0.7V76.45z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#CAFFFF;" d="M186.5,76.75c0,0.2-0.983,0.384-2.95,0.55
+			c-1.967,0.134-4.333,0.2-7.1,0.2h-79.7c-2.767,0-5.15-0.066-7.15-0.2c-1.967-0.166-2.95-0.35-2.95-0.55V76.1
+			c0-0.199,0.983-0.366,2.95-0.5c2-0.166,4.383-0.25,7.15-0.25h79.7c2.767,0,5.133,0.084,7.1,0.25c1.967,0.134,2.95,0.301,2.95,0.5
+			V76.75z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#202D30;" d="M188,59.15c0,0.5-1.017,0.933-3.05,1.3
+			c-2.066,0.366-4.55,0.55-7.45,0.55h-83c-2.9,0-5.367-0.184-7.4-0.55c-2.067-0.367-3.1-0.8-3.1-1.3V57.4
+			c0-0.5,1.033-0.934,3.1-1.301c2.033-0.366,4.5-0.55,7.4-0.55h83c2.9,0,5.384,0.184,7.45,0.55C186.983,56.467,188,56.9,188,57.4
+			V59.15z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#CAFFFF;" d="M187,58.8c0,0.334-1,0.617-3,0.851
+			c-2.033,0.233-4.45,0.35-7.25,0.35h-81.3c-2.833,0-5.25-0.116-7.25-0.35s-3-0.517-3-0.851v-1.05c0-0.333,1-0.616,3-0.85
+			s4.417-0.351,7.25-0.351h81.3c2.8,0,5.217,0.117,7.25,0.351c2,0.233,3,0.517,3,0.85V58.8z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#202D30;" d="M188,68.9c0,0.399-1.017,0.75-3.05,1.05
+			c-2.066,0.267-4.55,0.399-7.45,0.399h-83c-2.9,0-5.367-0.133-7.4-0.399c-2.067-0.3-3.1-0.65-3.1-1.05V67.6
+			c0-0.399,1.033-0.733,3.1-1c2.033-0.3,4.5-0.449,7.4-0.449h83c2.9,0,5.384,0.149,7.45,0.449c2.033,0.267,3.05,0.601,3.05,1V68.9z"
+			/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#CAFFFF;" d="M186.7,68.8c0,0.267-1,0.483-3,0.65
+			c-2,0.166-4.417,0.25-7.25,0.25H95.4c-2.833,0-5.233-0.084-7.2-0.25c-2-0.167-3-0.384-3-0.65v-0.75c0-0.233,1-0.45,3-0.649
+			c1.966-0.167,4.367-0.25,7.2-0.25h81.05c2.833,0,5.25,0.083,7.25,0.25c2,0.199,3,0.416,3,0.649V68.8z"/>
+		<polygon style="fill-rule:evenodd;clip-rule:evenodd;fill:#3D5559;" points="191.05,49.75 81.15,49.75 74.25,45.15 199,44.75 		
+			"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#324547;" d="M199,44.75l-5,3c-20.667-0.467-38.884-0.8-54.65-1
+			c-9.866-0.134-22.899,0.033-39.1,0.5l-21.4,0.8l-3.15-2.3L199,44.75z"/>
+		<polygon style="fill-rule:evenodd;clip-rule:evenodd;fill:#202D30;" points="196.7,51.75 76,51.4 79.7,49.05 192.7,49.4 		"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#202D30;" d="M195.5,51.25c1.833,1.467,2.95,3.25,3.35,5.35
+			c-2.633-0.933-7.466-1.533-14.5-1.8c-8.733-0.366-25.866-0.55-51.399-0.55c-22.6-0.167-37.034-0.233-43.3-0.2
+			c-9.066,0.066-14.6,0.617-16.6,1.65c0.2-0.634,0.534-1.351,1-2.15L76,51.4L195.5,51.25z"/>
+		<polygon style="fill-rule:evenodd;clip-rule:evenodd;fill:#29383A;" points="199,44.75 74.25,45.15 74.5,43.75 199.2,43.05 		"/>
+		<polygon style="fill-rule:evenodd;clip-rule:evenodd;fill:#557677;" points="199,44.25 199,44.95 74.25,45.3 74.5,44.65 		"/>
+		<g>
+			
+				<radialGradient id="SVGID_2_" cx="139.5" cy="76.25" r="5.525" gradientTransform="matrix(1.192488e-008 -1 16.6335 1.983523e-007 -1128.8031 215.75)" gradientUnits="userSpaceOnUse">
+				<stop  offset="0" style="stop-color:#CAFFFF;stop-opacity:0.8471"/>
+				<stop  offset="0.2667" style="stop-color:#BEF0F0;stop-opacity:0.4"/>
+				<stop  offset="0.5922" style="stop-color:#B7E6E6;stop-opacity:0.0941"/>
+				<stop  offset="1" style="stop-color:#B4E3E3;stop-opacity:0"/>
+			</radialGradient>
+			<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_2_);" d="M186.05,72.35c12.834,1.067,19.25,2.367,19.25,3.9
+				c0,1.5-6.416,2.8-19.25,3.9c-12.899,1.066-28.416,1.6-46.55,1.6c-18.133,0-33.65-0.533-46.55-1.6
+				c-12.833-1.101-19.25-2.4-19.25-3.9c0-1.533,6.417-2.833,19.25-3.9c12.833-1.066,28.35-1.6,46.55-1.6
+				S173.217,71.283,186.05,72.35z"/>
+			
+				<radialGradient id="SVGID_3_" cx="137.4502" cy="67.75" r="6.0375" gradientTransform="matrix(1.192488e-008 -1 15.1222 1.803299e-007 -887.0757 205.2002)" gradientUnits="userSpaceOnUse">
+				<stop  offset="0" style="stop-color:#CAFFFF;stop-opacity:0.8471"/>
+				<stop  offset="0.2667" style="stop-color:#BEF0F0;stop-opacity:0.4"/>
+				<stop  offset="0.5922" style="stop-color:#B7E6E6;stop-opacity:0.0941"/>
+				<stop  offset="1" style="stop-color:#B4E3E3;stop-opacity:0"/>
+			</radialGradient>
+			<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_3_);" d="M184.65,63.5c13.033,1.167,19.55,2.583,19.55,4.25
+				s-6.517,3.083-19.55,4.25c-13.067,1.167-28.801,1.75-47.2,1.75c-18.434,0-34.167-0.583-47.2-1.75S70.7,69.417,70.7,67.75
+				s6.517-3.083,19.55-4.25c12.967-1.167,28.7-1.75,47.2-1.75C155.917,61.75,171.65,62.333,184.65,63.5z"/>
+			
+				<radialGradient id="SVGID_4_" cx="138.75" cy="57.75" r="6.0375" gradientTransform="matrix(1.192488e-008 -1 15.3375 1.828976e-007 -746.9891 196.5)" gradientUnits="userSpaceOnUse">
+				<stop  offset="0" style="stop-color:#CAFFFF;stop-opacity:0.8471"/>
+				<stop  offset="0.2667" style="stop-color:#BEF0F0;stop-opacity:0.4"/>
+				<stop  offset="0.5922" style="stop-color:#B7E6E6;stop-opacity:0.0941"/>
+				<stop  offset="1" style="stop-color:#B4E3E3;stop-opacity:0"/>
+			</radialGradient>
+			<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_4_);" d="M185.95,53.5c13.033,1.167,19.55,2.583,19.55,4.25
+				s-6.517,3.083-19.55,4.25c-13.066,1.167-28.8,1.75-47.2,1.75c-18.433,0-34.167-0.583-47.2-1.75C78.517,60.833,72,59.417,72,57.75
+				s6.517-3.083,19.55-4.25c12.967-1.167,28.7-1.75,47.2-1.75C157.217,51.75,172.95,52.333,185.95,53.5z"/>
+		</g>
+	</g>
+</g>
+<g id="price_x5F_tag_x5F_pt_x5F_mc">
+	
+		<use xlink:href="#price_x5F_tag_x5F_pt_x5F_mc_1_"  width="-32766" height="-32766" id="price_x5F_tag_x5F_pt" x="16383" y="16383" transform="matrix(1 0 0 -1 134.7002 86)" style="overflow:visible;"/>
+</g>
+</svg>

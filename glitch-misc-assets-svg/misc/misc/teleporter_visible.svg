@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 15.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="124px" height="305px" viewBox="0 0 124 305" style="enable-background:new 0 0 124 305;" xml:space="preserve">
+<symbol  id="glowDot1" viewBox="-4.35 -4.351 8.65 8.7">
+	<g id="Layer_1_6_">
+		
+			<radialGradient id="SVGID_1_" cx="-0.0498" cy="-4.882813e-004" r="4.325" gradientTransform="matrix(1 0 0 -1 0 -9.765625e-004)" gradientUnits="userSpaceOnUse">
+			<stop  offset="0" style="stop-color:#D7F3FF;stop-opacity:0.6784"/>
+			<stop  offset="1" style="stop-color:#DFFDFB;stop-opacity:0"/>
+		</radialGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_1_);" d="M4.3,0c0-1.2-0.417-2.233-1.25-3.1
+			c-0.867-0.833-1.9-1.25-3.1-1.25c-1.2,0-2.216,0.417-3.05,1.25C-3.933-2.234-4.35-1.2-4.35,0c0,1.2,0.417,2.217,1.25,3.05
+			c0.833,0.866,1.85,1.3,3.05,1.3c1.2,0,2.233-0.434,3.1-1.3C3.884,2.216,4.3,1.2,4.3,0z"/>
+	</g>
+</symbol>
+<symbol  id="portal">
+	<g id="pool_1_">
+	</g>
+	<g id="glow_1_">
+	</g>
+	<g>
+		<g id="mask_1_">
+		</g>
+		<g id="orbs_soft_1_">
+		</g>
+		<g id="orbs_hard_1_">
+		</g>
+		<g id="crackle_1_">
+		</g>
+	</g>
+	<g id="beam_border_1_">
+	</g>
+	<g id="Layer_8_1_">
+	</g>
+</symbol>
+<symbol  id="spot1" viewBox="-2 -2 4 4">
+	<g id="Layer_1_4_">
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;" d="M2,0c0-0.566-0.2-1.033-0.6-1.4C1.034-1.8,0.567-2,0-2
+			c-0.533,0-1,0.2-1.4,0.6C-1.8-1.033-2-0.566-2,0c0,0.533,0.2,1,0.6,1.4S-0.533,2,0,2c0.567,0,1.034-0.2,1.4-0.6C1.8,1,2,0.533,2,0
+			z"/>
+	</g>
+</symbol>
+<symbol  id="spot2" viewBox="-1 -1 2 2">
+	<g id="Layer_1_5_">
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;" d="M1,0c0-0.667-0.333-1-1-1c-0.666,0-1,0.333-1,1s0.334,1,1,1
+			C0.667,1,1,0.667,1,0z"/>
+	</g>
+</symbol>
+<use xlink:href="#portal"  width="-32766" height="-32766" id="portal_x5F_mc" x="16383" y="16383" transform="matrix(1 0 0 -1 58.8999 160.6504)" style="overflow:visible;"/>
+</svg>

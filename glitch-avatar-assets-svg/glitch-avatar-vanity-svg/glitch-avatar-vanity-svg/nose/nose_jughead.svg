@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 15.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Rainbow_x5F_Eyes" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+	 y="0px" width="550px" height="400px" viewBox="0 0 550 400" style="enable-background:new 0 0 550 400;" xml:space="preserve">
+<symbol  id="flash0.ai_Assets_x5F_0_x2F_Big_x5F_Eyebrows_x2F__x3C_Path_x3E_" viewBox="0 -3.05 2.6 3.05">
+	<g id="Layer_1_5_">
+		<polygon style="fill-rule:evenodd;clip-rule:evenodd;" points="2.6,0 1,-1.25 1,-3.05 0,-0.2 		"/>
+	</g>
+</symbol>
+<symbol  id="flash0.ai_Assets_x5F_0_x2F_Big_x5F_Eyebrows_x2F__x3C_Path_x3E__x5F_1" viewBox="0 -3.55 3.9 3.35">
+	<g id="Layer_1_4_">
+		<path style="fill-rule:evenodd;clip-rule:evenodd;" d="M3.9-0.2c-0.987-0.197-1.653-0.581-2-1.15c-0.467-0.7-0.667-1.433-0.6-2.2
+			L0-0.3L3.9-0.2z"/>
+	</g>
+</symbol>
+<symbol  id="flash0.ai_Assets_x5F_0_x2F_Big_x5F_Eyebrows_x2F__x3C_Path_x3E__x5F_2" viewBox="0 -1.191 10.606 1.235">
+	<g id="Layer_1_3_">
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFD;" d="M0-0.85v0.55c7.233,0.566,10.767,0.433,10.6-0.4
+			C10.5-1.3,6.967-1.35,0-0.85z"/>
+	</g>
+</symbol>
+<symbol  id="flash0.ai_Assets_x5F_0_x2F_Big_x5F_Eyebrows_x2F__x3C_Path_x3E__x5F_3" viewBox="0 -4.25 12.045 4.282">
+	<g id="Layer_1_2_">
+		<path style="fill-rule:evenodd;clip-rule:evenodd;" d="M0-4.05v0.9h9.55c1.333,0,1.833,0.683,1.5,2.05
+			c-0.066,0.4-0.7,0.667-1.9,0.8l-1.8,0.05c2.4,0.433,3.816,0.367,4.25-0.2c0.467-0.667,0.566-1.4,0.3-2.2
+			c-0.2-0.667-0.55-1.133-1.05-1.4C10.317-4.317,6.7-4.317,0-4.05z"/>
+	</g>
+</symbol>
+<symbol  id="sideNose" viewBox="-1.95 -5.645 9.091 7.125">
+	<g id="Big_x5F_Eyebrows_1_">
+		<g>
+			
+				<use xlink:href="#flash0.ai_Assets_x5F_0_x2F_Big_x5F_Eyebrows_x2F__x3C_Path_x3E__x5F_3"  width="12.045" height="4.282" y="-4.25" transform="matrix(0.7547 0 0 0.9703 -1.9502 1.4502)" style="overflow:visible;opacity:0.25;enable-background:new    ;"/>
+			
+				<use xlink:href="#flash0.ai_Assets_x5F_0_x2F_Big_x5F_Eyebrows_x2F__x3C_Path_x3E__x5F_2"  width="10.606" height="1.235" y="-1.191" transform="matrix(0.7547 0 0 0.9703 -1.9502 0.8994)" style="overflow:visible;opacity:0.3984;enable-background:new    ;"/>
+			
+				<use xlink:href="#flash0.ai_Assets_x5F_0_x2F_Big_x5F_Eyebrows_x2F__x3C_Path_x3E__x5F_1"  width="3.9" height="3.35" y="-3.55" transform="matrix(0.7547 0 0 0.9703 -1.9502 -2.2002)" style="overflow:visible;opacity:0.25;enable-background:new    ;"/>
+			
+				<use xlink:href="#flash0.ai_Assets_x5F_0_x2F_Big_x5F_Eyebrows_x2F__x3C_Path_x3E_"  width="2.6" height="3.05" y="-3.05" transform="matrix(0.7547 0 0 0.9703 -1.9502 -2.4004)" style="overflow:visible;opacity:0.25;enable-background:new    ;"/>
+		</g>
+	</g>
+</symbol>
+<use xlink:href="#sideNose"  width="9.091" height="7.125" x="-1.95" y="-5.645" transform="matrix(1 0 0 -1 271.8999 87.6001)" style="overflow:visible;"/>
+</svg>

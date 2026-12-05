@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 15.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="47.3px" height="51.1px" viewBox="0 0 47.3 51.1" style="enable-background:new 0 0 47.3 51.1;" xml:space="preserve">
+<symbol  id="coinop2" viewBox="-110.4 0 220.8 99.851">
+	<g id="Layer_1_2_">
+		<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="1.25" y1="75.8008" x2="135.25" y2="75.8008">
+			<stop  offset="0" style="stop-color:#BF8C26"/>
+			<stop  offset="0.0863" style="stop-color:#DFB360"/>
+			<stop  offset="0.4275" style="stop-color:#B38227"/>
+			<stop  offset="1" style="stop-color:#845E2B"/>
+		</linearGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_1_);" d="M-88.125,59.45c-0.117,0.658-0.175,1.325-0.175,2
+			c0,0.036,0,0.069,0,0.1c0.073,8.426,8.689,15.626,25.85,21.601c17.233,6,38.05,9,62.45,9c24.4,0,45.217-3,62.45-9
+			c17.198-5.977,25.832-13.177,25.9-21.601c0-0.033,0-0.066,0-0.1c0-0.675-0.059-1.342-0.175-2
+			c-1.255,7.619-9.83,14.187-25.725,19.7c-17.233,6-38.05,9-62.45,9c-24.4,0-45.217-3-62.45-9
+			C-78.313,73.637-86.872,67.07-88.125,59.45z"/>
+		
+			<radialGradient id="SVGID_2_" cx="0.0249" cy="61.4502" r="129.7548" gradientTransform="matrix(1 0 0 0.348 0 40.0674)" gradientUnits="userSpaceOnUse">
+			<stop  offset="0.3765" style="stop-color:#CC9933"/>
+			<stop  offset="1" style="stop-color:#996600"/>
+		</radialGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_2_);" d="M88.175,59.45c-0.55-3.381-2.533-6.557-5.95-9.525
+			C77.908,46.189,71.316,42.781,62.45,39.7c-17.233-6-38.05-9-62.45-9c-24.4,0-45.217,3-62.45,9
+			c-8.849,3.081-15.424,6.489-19.725,10.225c-3.417,2.97-5.4,6.145-5.95,9.525c1.253,7.62,9.812,14.187,25.675,19.7
+			c17.233,6,38.05,9,62.45,9c24.4,0,45.217-3,62.45-9C78.345,73.637,86.92,67.069,88.175,59.45z"/>
+		
+			<radialGradient id="SVGID_3_" cx="0" cy="61.4258" r="111.6674" gradientTransform="matrix(1 0 0 0.348 0 40.0498)" gradientUnits="userSpaceOnUse">
+			<stop  offset="0.8941" style="stop-color:#CC9966"/>
+			<stop  offset="1" style="stop-color:#9F6C20"/>
+		</radialGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_3_);" d="M-88.125,59.45c0.55-3.381,2.533-6.556,5.95-9.525
+			c4.301-3.735,10.876-7.144,19.725-10.225c17.233-6,38.05-9,62.45-9c24.4,0,45.217,3,62.45,9
+			c8.866,3.081,15.458,6.489,19.775,10.225c3.417,2.969,5.4,6.145,5.95,9.525c0.117,0.658,0.175,1.325,0.175,2
+			c0,0.033,0,0.066,0,0.1c-0.068,8.424-8.702,15.624-25.9,21.601c-17.233,6-38.05,9-62.45,9c-24.4,0-45.217-3-62.45-9
+			C-79.61,77.176-88.227,69.976-88.3,61.55c0-0.03,0-0.063,0-0.1C-88.3,60.775-88.242,60.108-88.125,59.45z M-110.4,61.075v0.375
+			c0,0.066,0,0.134,0,0.2c0.136,10.514,10.919,19.497,32.351,26.95c21.533,7.5,47.55,11.25,78.05,11.25s56.533-3.75,78.1-11.25
+			c21.364-7.441,32.13-16.408,32.3-26.9c0-0.083,0-0.167,0-0.25v-0.375c-0.098-3.931-1.673-7.647-4.725-11.15
+			c-3.656-4.18-9.431-8.055-17.325-11.625c-3.092-1.396-6.509-2.746-10.25-4.05C56.533,26.75,30.5,23,0,23s-56.517,3.75-78.05,11.25
+			c-3.741,1.301-7.157,2.651-10.25,4.05c-7.913,3.569-13.705,7.444-17.375,11.625C-108.727,53.427-110.302,57.144-110.4,61.075z"/>
+		<linearGradient id="SVGID_4_" gradientUnits="userSpaceOnUse" x1="-108.8496" y1="30.5371" x2="111.9507" y2="30.5371">
+			<stop  offset="0" style="stop-color:#BF8C26"/>
+			<stop  offset="0.0863" style="stop-color:#DFB360"/>
+			<stop  offset="0.4275" style="stop-color:#B38227"/>
+			<stop  offset="1" style="stop-color:#845E2B"/>
+		</linearGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_4_);" d="M110.4,61.075V38.45c0-10.634-10.767-19.7-32.3-27.2
+			C56.533,3.75,30.5,0,0,0s-56.517,3.75-78.05,11.25c-21.567,7.5-32.351,16.566-32.351,27.2v22.625
+			c0.099-3.932,1.674-7.648,4.726-11.15c3.67-4.181,9.462-8.056,17.375-11.625c3.093-1.398,6.509-2.749,10.25-4.05
+			C-56.517,26.75-30.5,23,0,23s56.533,3.75,78.1,11.25c3.741,1.304,7.158,2.653,10.25,4.05c7.894,3.57,13.669,7.445,17.325,11.625
+			C108.727,53.428,110.302,57.145,110.4,61.075z"/>
+	</g>
+</symbol>
+<symbol  id="item_x5F_coin" viewBox="-22.642 0 45.285 20.479">
+	<g id="Layer_1_3_">
+		
+			<use xlink:href="#coinop2"  width="220.8" height="99.851" x="-110.4" transform="matrix(0.2051 0 0 0.2051 0 0)" style="overflow:visible;"/>
+	</g>
+</symbol>
+<use xlink:href="#item_x5F_coin"  width="45.285" height="20.479" x="-22.642" transform="matrix(1 0 0 -1 23.0498 50.5)" style="overflow:visible;"/>
+</svg>

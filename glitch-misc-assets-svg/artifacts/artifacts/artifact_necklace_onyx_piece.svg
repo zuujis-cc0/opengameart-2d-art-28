@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 15.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="50px" height="50px" viewBox="0 0 50 50" style="enable-background:new 0 0 50 50;" xml:space="preserve">
+<g>
+	<g>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#4F4745;" d="M29.1,46c0,1.134-0.399,2.1-1.199,2.9
+			C27.1,49.7,26.134,50.1,25,50.1c-1.133,0-2.1-0.399-2.9-1.199c-0.8-0.801-1.2-1.767-1.2-2.9s0.4-2.1,1.2-2.9
+			c0.8-0.8,1.767-1.199,2.9-1.199c1.134,0,2.1,0.399,2.9,1.199C28.7,43.9,29.1,44.866,29.1,46z"/>
+		
+			<radialGradient id="SVGID_1_" cx="23.8501" cy="44.7998" r="5.125" gradientTransform="matrix(1 0 0 -1 0 89.5996)" gradientUnits="userSpaceOnUse">
+			<stop  offset="0" style="stop-color:#FFFFFF;stop-opacity:0.549"/>
+			<stop  offset="0.1843" style="stop-color:#FFFFFF;stop-opacity:0.1098"/>
+			<stop  offset="0.4157" style="stop-color:#FFFFFF;stop-opacity:0"/>
+		</radialGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_1_);" d="M29.1,46c0,1.134-0.399,2.1-1.199,2.9
+			C27.1,49.7,26.134,50.1,25,50.1c-1.133,0-2.1-0.399-2.9-1.199c-0.8-0.801-1.2-1.767-1.2-2.9s0.4-2.1,1.2-2.9
+			c0.8-0.8,1.767-1.199,2.9-1.199c1.134,0,2.1,0.399,2.9,1.199C28.7,43.9,29.1,44.866,29.1,46z"/>
+	</g>
+	<g>
+		
+			<radialGradient id="SVGID_2_" cx="38.0098" cy="35.8008" r="1.3328" gradientTransform="matrix(0.9191 0.3939 0.272 -0.8347 -20.8738 64.0617)" gradientUnits="userSpaceOnUse">
+			<stop  offset="0.0078" style="stop-color:#000000;stop-opacity:0.4196"/>
+			<stop  offset="0.9686" style="stop-color:#000000"/>
+		</radialGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_2_);" d="M22.9,48.3c-0.066-0.133-0.083-0.267-0.05-0.399
+			c0.033-0.233,0.25-0.334,0.65-0.301c0.5,0.067,0.933,0.25,1.3,0.551c0.367,0.3,0.434,0.566,0.2,0.8
+			c-0.2,0.233-0.55,0.267-1.05,0.1C23.45,48.884,23.1,48.634,22.9,48.3z"/>
+		
+			<radialGradient id="SVGID_3_" cx="21.9072" cy="49.3828" r="1.0015" gradientTransform="matrix(0.9992 -0.0407 -0.0463 -1.1369 4.2958 105.4832)" gradientUnits="userSpaceOnUse">
+			<stop  offset="0.0078" style="stop-color:#FFFFFF"/>
+			<stop  offset="0.4157" style="stop-color:#FFFFFF;stop-opacity:0.1294"/>
+		</radialGradient>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_3_);" d="M22.85,47.95c0,0.133,0.017,0.25,0.05,0.35
+			c0.2,0.334,0.55,0.584,1.05,0.75c0.5,0.167,0.85,0.134,1.05-0.1c0.066-0.066,0.1-0.15,0.1-0.25c0.034,0.133,0,0.25-0.1,0.35
+			c-0.2,0.267-0.583,0.3-1.15,0.101c-0.533-0.2-0.9-0.467-1.1-0.801c-0.067-0.133-0.083-0.267-0.05-0.399
+			c0.033-0.267,0.25-0.384,0.65-0.351C23.05,47.6,22.883,47.717,22.85,47.95z"/>
+	</g>
+</g>
+</svg>

@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="744.09448819"
+   height="1052.3622047"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.2 r9819"
+   sodipodi:docname="New document 1">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.92692476"
+     inkscape:cx="558.80305"
+     inkscape:cy="470.20123"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#00aad4"
+       id="rect2985"
+       width="1024"
+       height="512"
+       x="31.428572"
+       y="326.64789"
+       inkscape:export-filename="D:\Freelancer\flat BG.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <g
+       id="g3468"
+       inkscape:export-filename="D:\Freelancer\mountains.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         style="fill:#786721"
+         d="m 31.428572,434.54543 c 0,0 85.333338,42.41546 128.000008,63.62321 42.66666,21.20774 80.92415,64.38267 128,63.62321 95.01182,-1.53276 159.54897,-136.45706 254.57144,-136.68336 95.87392,-0.22832 161.56239,135.36515 257.42857,136.68336 47.07733,0.64733 85.33334,-42.41547 128,-63.62321 42.66667,-21.20775 128.00001,-63.62321 128.00001,-63.62321 l 0,403.04849 -1024.000028,0 z"
+         id="path3206"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="caaaaacccc" />
+      <path
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         sodipodi:nodetypes="caaaaacccc"
+         inkscape:connector-curvature="0"
+         id="rect2999"
+         d="m 31.428572,452.46585 c 0,0 85.333338,40.6405 128.000008,60.96076 42.66666,20.32026 80.92415,61.68843 128,60.96076 95.01182,-1.46863 159.54897,-130.74672 254.57144,-130.96354 95.87392,-0.21877 161.56239,129.70049 257.42857,130.96354 47.07733,0.62024 85.33334,-40.6405 128,-60.96076 42.66667,-20.32026 128.00001,-60.96076 128.00001,-60.96076 l 0,386.18204 -1024.000028,0 z"
+         style="fill:#aa8800" />
+    </g>
+    <g
+       id="g3480"
+       inkscape:export-filename="D:\Freelancer\clouds.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <g
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         id="g3428">
+        <g
+           id="g3361">
+          <path
+             d="m 335.65506,439.02884 a 56.451077,56.451077 0 1 1 -112.90216,0 56.451077,56.451077 0 1 1 112.90216,0 z"
+             sodipodi:ry="56.451077"
+             sodipodi:rx="56.451077"
+             sodipodi:cy="439.02884"
+             sodipodi:cx="279.20398"
+             id="path3316"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 398.20896,462.67728 a 53.075809,32.802654 0 1 1 -106.15162,0 53.075809,32.802654 0 1 1 106.15162,0 z"
+             sodipodi:ry="32.802654"
+             sodipodi:rx="53.075809"
+             sodipodi:cy="462.67728"
+             sodipodi:cx="345.13315"
+             id="path3318"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 294.46103,464.96582 a 70.182419,35.091209 0 1 1 -140.36484,0 70.182419,35.091209 0 1 1 140.36484,0 z"
+             sodipodi:ry="35.091209"
+             sodipodi:rx="70.182419"
+             sodipodi:cy="464.96582"
+             sodipodi:cx="224.27861"
+             id="path3320"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 376.84908,422.24609 a 28.988392,28.988392 0 1 1 -57.97678,0 28.988392,28.988392 0 1 1 57.97678,0 z"
+             sodipodi:ry="28.988392"
+             sodipodi:rx="28.988392"
+             sodipodi:cy="422.24609"
+             sodipodi:cx="347.86069"
+             id="path3322"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 248.65741,430.63748 a 25.920744,16.019901 0 1 1 -51.84149,0 25.920744,16.019901 0 1 1 51.84149,0 z"
+             sodipodi:ry="16.019901"
+             sodipodi:rx="25.920744"
+             sodipodi:cy="430.63748"
+             sodipodi:cx="222.73666"
+             id="path3324"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+        </g>
+        <g
+           id="g3391"
+           transform="matrix(0.93506493,0,0,0.93506493,10.006246,32.471237)"
+           style="fill:#ffffff">
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3393"
+             sodipodi:cx="279.20398"
+             sodipodi:cy="439.02884"
+             sodipodi:rx="56.451077"
+             sodipodi:ry="56.451077"
+             d="m 335.65506,439.02884 c 0,31.17707 -25.27401,56.45108 -56.45108,56.45108 -31.17707,0 -56.45108,-25.27401 -56.45108,-56.45108 0,-31.17707 25.27401,-56.45108 56.45108,-56.45108 31.17707,0 56.45108,25.27401 56.45108,56.45108 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3395"
+             sodipodi:cx="345.13315"
+             sodipodi:cy="462.67728"
+             sodipodi:rx="53.075809"
+             sodipodi:ry="32.802654"
+             d="m 398.20896,462.67728 c 0,18.1164 -23.76285,32.80265 -53.07581,32.80265 -29.31296,0 -53.07581,-14.68625 -53.07581,-32.80265 0,-18.11641 23.76285,-32.80266 53.07581,-32.80266 29.31296,0 53.07581,14.68625 53.07581,32.80266 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3397"
+             sodipodi:cx="224.27861"
+             sodipodi:cy="464.96582"
+             sodipodi:rx="70.182419"
+             sodipodi:ry="35.091209"
+             d="m 294.46103,464.96582 c 0,19.38034 -31.42174,35.09121 -70.18242,35.09121 -38.76068,0 -70.18242,-15.71087 -70.18242,-35.09121 0,-19.38034 31.42174,-35.09121 70.18242,-35.09121 38.76068,0 70.18242,15.71087 70.18242,35.09121 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3399"
+             sodipodi:cx="347.86069"
+             sodipodi:cy="422.24609"
+             sodipodi:rx="28.988392"
+             sodipodi:ry="28.988392"
+             d="m 376.84908,422.24609 c 0,16.00985 -12.97855,28.9884 -28.98839,28.9884 -16.00985,0 -28.98839,-12.97855 -28.98839,-28.9884 0,-16.00984 12.97854,-28.98839 28.98839,-28.98839 16.00984,0 28.98839,12.97855 28.98839,28.98839 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3401"
+             sodipodi:cx="222.73666"
+             sodipodi:cy="430.63748"
+             sodipodi:rx="25.920744"
+             sodipodi:ry="16.019901"
+             d="m 248.65741,430.63748 c 0,8.84755 -11.60511,16.0199 -25.92075,16.0199 -14.31563,0 -25.92074,-7.17235 -25.92074,-16.0199 0,-8.84755 11.60511,-16.0199 25.92074,-16.0199 14.31564,0 25.92075,7.17235 25.92075,16.0199 z" />
+        </g>
+      </g>
+      <g
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         id="g3442">
+        <g
+           id="g3403">
+          <path
+             d="m 537.04809,395.54626 a 35.091209,31.276949 0 1 1 -70.18242,0 35.091209,31.276949 0 1 1 70.18242,0 z"
+             sodipodi:ry="31.276949"
+             sodipodi:rx="35.091209"
+             sodipodi:cy="395.54626"
+             sodipodi:cx="501.95688"
+             id="path3338"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 497.37978,396.30911 a 49.585407,27.462687 0 1 1 -99.17081,0 49.585407,27.462687 0 1 1 99.17081,0 z"
+             sodipodi:ry="27.462687"
+             sodipodi:rx="49.585407"
+             sodipodi:cy="396.30911"
+             sodipodi:cx="447.79437"
+             id="path3340"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 625.53895,399.36053 a 83.913765,18.308458 0 1 1 -167.82753,0 83.913765,18.308458 0 1 1 167.82753,0 z"
+             sodipodi:ry="18.308458"
+             sodipodi:rx="83.913765"
+             sodipodi:cy="399.36053"
+             sodipodi:cx="541.62518"
+             id="path3342"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+        </g>
+        <g
+           id="g3408"
+           transform="matrix(0.86888198,0,0,0.86888198,52.212374,55.964218)"
+           style="fill:#ffffff">
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3410"
+             sodipodi:cx="501.95688"
+             sodipodi:cy="395.54626"
+             sodipodi:rx="35.091209"
+             sodipodi:ry="31.276949"
+             d="m 537.04809,395.54626 c 0,17.27379 -15.71087,31.27695 -35.09121,31.27695 -19.38034,0 -35.09121,-14.00316 -35.09121,-31.27695 0,-17.27378 15.71087,-31.27694 35.09121,-31.27694 19.38034,0 35.09121,14.00316 35.09121,31.27694 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3412"
+             sodipodi:cx="447.79437"
+             sodipodi:cy="396.30911"
+             sodipodi:rx="49.585407"
+             sodipodi:ry="27.462687"
+             d="m 497.37978,396.30911 c 0,15.16723 -22.20014,27.46269 -49.58541,27.46269 -27.38526,0 -49.5854,-12.29546 -49.5854,-27.46269 0,-15.16722 22.20014,-27.46268 49.5854,-27.46268 27.38527,0 49.58541,12.29546 49.58541,27.46268 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3414"
+             sodipodi:cx="541.62518"
+             sodipodi:cy="399.36053"
+             sodipodi:rx="83.913765"
+             sodipodi:ry="18.308458"
+             d="m 625.53895,399.36053 c 0,10.11149 -37.56947,18.30846 -83.91377,18.30846 -46.34429,0 -83.91376,-8.19697 -83.91376,-18.30846 0,-10.11148 37.56947,-18.30845 83.91376,-18.30845 46.3443,0 83.91377,8.19697 83.91377,18.30845 z" />
+        </g>
+      </g>
+      <g
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         transform="translate(2,-4)"
+         id="g3452">
+        <g
+           id="g3354">
+          <path
+             d="m 855.92043,439.02884 c 0,34.54756 -28.68942,62.55389 -64.07961,62.55389 -35.39019,0 -64.0796,-28.00633 -64.0796,-62.55389 0,-34.54756 28.68941,-62.55389 64.0796,-62.55389 35.39019,0 64.07961,28.00633 64.07961,62.55389 z"
+             sodipodi:ry="62.553894"
+             sodipodi:rx="64.079605"
+             sodipodi:cy="439.02884"
+             sodipodi:cx="791.84082"
+             id="path3344"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 964.24542,458.86301 c 0,19.38034 -36.88639,35.09121 -82.38806,35.09121 -45.50167,0 -82.38806,-15.71087 -82.38806,-35.09121 0,-19.38034 36.88639,-35.09121 82.38806,-35.09121 45.50167,0 82.38806,15.71087 82.38806,35.09121 z"
+             sodipodi:ry="35.091209"
+             sodipodi:rx="82.388062"
+             sodipodi:cy="458.86301"
+             sodipodi:cx="881.85736"
+             id="path3346"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 787.26368,461.15158 c 0,19.80165 -32.7879,35.85406 -73.23383,35.85406 -40.44593,0 -73.23384,-16.05241 -73.23384,-35.85406 0,-19.80165 32.78791,-35.85406 73.23384,-35.85406 40.44593,0 73.23383,16.05241 73.23383,35.85406 z"
+             sodipodi:ry="35.854061"
+             sodipodi:rx="73.233833"
+             sodipodi:cy="461.15158"
+             sodipodi:cx="714.02985"
+             id="path3348"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 750.64676,426.06036 c 0,17.27379 -20.49244,31.27695 -45.77115,31.27695 -25.2787,0 -45.77114,-14.00316 -45.77114,-31.27695 0,-17.27378 20.49244,-31.27695 45.77114,-31.27695 25.27871,0 45.77115,14.00317 45.77115,31.27695 z"
+             sodipodi:ry="31.276949"
+             sodipodi:rx="45.771145"
+             sodipodi:cy="426.06036"
+             sodipodi:cx="704.87561"
+             id="path3350"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+          <path
+             d="m 918.47427,417.66898 c 0,18.53771 -18.10166,33.5655 -40.43118,33.5655 -22.32952,0 -40.43118,-15.02779 -40.43118,-33.5655 0,-18.53772 18.10166,-33.56551 40.43118,-33.56551 22.32952,0 40.43118,15.02779 40.43118,33.56551 z"
+             sodipodi:ry="33.565506"
+             sodipodi:rx="40.431179"
+             sodipodi:cy="417.66898"
+             sodipodi:cx="878.04309"
+             id="path3352"
+             style="fill:#ececec"
+             sodipodi:type="arc" />
+        </g>
+        <g
+           id="g3416"
+           transform="matrix(0.95121951,0,0,0.95121951,31.258344,24.467452)"
+           style="fill:#ffffff">
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3418"
+             sodipodi:cx="791.84082"
+             sodipodi:cy="439.02884"
+             sodipodi:rx="64.079605"
+             sodipodi:ry="62.553894"
+             d="m 855.92043,439.02884 c 0,34.54756 -28.68942,62.55389 -64.07961,62.55389 -35.39019,0 -64.0796,-28.00633 -64.0796,-62.55389 0,-34.54756 28.68941,-62.55389 64.0796,-62.55389 35.39019,0 64.07961,28.00633 64.07961,62.55389 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3420"
+             sodipodi:cx="881.85736"
+             sodipodi:cy="458.86301"
+             sodipodi:rx="82.388062"
+             sodipodi:ry="35.091209"
+             d="m 964.24542,458.86301 c 0,19.38034 -36.88639,35.09121 -82.38806,35.09121 -45.50167,0 -82.38806,-15.71087 -82.38806,-35.09121 0,-19.38034 36.88639,-35.09121 82.38806,-35.09121 45.50167,0 82.38806,15.71087 82.38806,35.09121 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3422"
+             sodipodi:cx="714.02985"
+             sodipodi:cy="461.15158"
+             sodipodi:rx="73.233833"
+             sodipodi:ry="35.854061"
+             d="m 787.26368,461.15158 c 0,19.80165 -32.7879,35.85406 -73.23383,35.85406 -40.44593,0 -73.23384,-16.05241 -73.23384,-35.85406 0,-19.80165 32.78791,-35.85406 73.23384,-35.85406 40.44593,0 73.23383,16.05241 73.23383,35.85406 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3424"
+             sodipodi:cx="704.87561"
+             sodipodi:cy="426.06036"
+             sodipodi:rx="45.771145"
+             sodipodi:ry="31.276949"
+             d="m 750.64676,426.06036 c 0,17.27379 -20.49244,31.27695 -45.77115,31.27695 -25.2787,0 -45.77114,-14.00316 -45.77114,-31.27695 0,-17.27378 20.49244,-31.27695 45.77114,-31.27695 25.27871,0 45.77115,14.00317 45.77115,31.27695 z" />
+          <path
+             sodipodi:type="arc"
+             style="fill:#ffffff"
+             id="path3426"
+             sodipodi:cx="878.04309"
+             sodipodi:cy="417.66898"
+             sodipodi:rx="40.431179"
+             sodipodi:ry="33.565506"
+             d="m 918.47427,417.66898 c 0,18.53771 -18.10166,33.5655 -40.43118,33.5655 -22.32952,0 -40.43118,-15.02779 -40.43118,-33.5655 0,-18.53772 18.10166,-33.56551 40.43118,-33.56551 22.32952,0 40.43118,15.02779 40.43118,33.56551 z" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g3472"
+       inkscape:export-filename="D:\Freelancer\Grassland2.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         style="fill:#008000"
+         d="m 31.428572,578.34999 c 0,0 123.379378,47.51811 187.371998,48.86498 115.37851,2.42841 224.95359,-75.47317 340.3423,-73.82962 102.67734,1.46251 198.69588,74.62676 301.38051,74.30289 66.48414,-0.20967 194.90522,-49.33825 194.90522,-49.33825 l 0,260.29788 -1024.000028,0 z"
+         id="path3264"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="caaacccc" />
+      <path
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         sodipodi:nodetypes="caaacccc"
+         inkscape:connector-curvature="0"
+         id="rect3002"
+         d="m 31.428572,585.24033 c 0,0 123.379378,46.26025 187.371998,47.57147 115.37851,2.36413 224.95359,-73.47532 340.3423,-71.87527 102.67734,1.42379 198.69588,72.65131 301.38051,72.33602 66.48414,-0.20413 194.90522,-48.03222 194.90522,-48.03222 l 0,253.40754 -1024.000028,0 z"
+         style="fill:#00aa44" />
+    </g>
+    <g
+       id="g3476"
+       inkscape:export-filename="D:\Freelancer\Grassland1.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90">
+      <path
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         sodipodi:nodetypes="cssssssscccc"
+         inkscape:connector-curvature="0"
+         id="rect3005"
+         d="m 31.428572,687.17406 c 0,0 65.686161,-35.96473 102.285718,-36.75275 50.55289,-1.08843 93.43889,49.60884 143.71429,44.62834 53.3454,-5.28462 84.36771,-74.71042 138,-76.1307 48.16041,-1.27537 79.8196,61.69212 128.00001,61.69212 48.1804,0 79.88228,-63.9496 128,-61.69212 55.1079,2.58543 83.17605,78.25856 138,84.0063 51.32118,5.3805 93.48885,-49.75894 145.14286,-49.87875 35.82625,-0.0831 100.85715,34.12756 100.85715,34.12756 l 0,151.47386 -1024.000028,0 z"
+         style="fill:#87de87" />
+      <path
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="D:\Freelancer\flat BG.png"
+         style="fill:#00d455"
+         d="m 31.428572,692.37868 c 0,0 65.686161,-34.729 102.285718,-35.48994 50.55289,-1.05103 93.43889,47.90429 143.71429,43.09492 53.3454,-5.10304 84.36771,-72.14339 138,-73.51486 48.16041,-1.23155 79.8196,59.57239 128.00001,59.57239 48.1804,0 79.88228,-61.75231 128,-59.57239 55.1079,2.49659 83.17605,75.56961 138,81.11985 51.32118,5.19563 93.48885,-48.04923 145.14286,-48.16492 35.82625,-0.0802 100.85715,32.95495 100.85715,32.95495 l 0,146.26924 -1024.000028,0 z"
+         id="path3268"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cssssssscccc" />
+    </g>
+  </g>
+</svg>

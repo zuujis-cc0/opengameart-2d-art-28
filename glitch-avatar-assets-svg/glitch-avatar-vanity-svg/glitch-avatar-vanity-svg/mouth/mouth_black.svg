@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 15.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="550px" height="400px" viewBox="0 0 550 400" style="enable-background:new 0 0 550 400;" xml:space="preserve">
+<symbol  id="flash0.ai_Assets_x2F_Goth_x5F_Eyes_x2F__x3C_Path_x3E_" viewBox="-0.038 -1.3 1.576 1.345">
+	<g id="Layer_1_3_">
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;" d="M0.2-0.9c-0.333,0.4-0.317,0.683,0.05,0.85
+			C0.65,0.15,1,0.033,1.3-0.4C1.633-0.733,1.617-1,1.25-1.2C0.883-1.4,0.533-1.3,0.2-0.9z"/>
+	</g>
+</symbol>
+<symbol  id="flash0.ai_Assets_x2F_Goth_x5F_Eyes_x2F__x3C_Path_x3E__x5F_1" viewBox="-0.035 -2.132 3.582 2.17">
+	<g id="Layer_1_2_">
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#302E2A;" d="M2.5-0.35c1.1-0.533,1.333-1.033,0.7-1.5
+			c-0.6-0.433-1.35-0.367-2.25,0.2C0.05-1.083-0.233-0.633,0.1-0.3C0.6,0.167,1.4,0.15,2.5-0.35z"/>
+	</g>
+</symbol>
+<symbol  id="sideMouth" viewBox="-3.3 -2.75 12.601 4.7">
+	<g id="Layer_2_2_">
+		
+			<use xlink:href="#sideMouthAnim"  width="12.601" height="4.7" x="-2.15" y="-2.4" transform="matrix(1 0 0 1 -1.1499 -0.3501)" style="overflow:visible;"/>
+	</g>
+	<g id="animStates_1_">
+	</g>
+</symbol>
+<symbol  id="sideMouthAnim" viewBox="-2.15 -2.4 12.601 4.7">
+	<g id="Layer_1_16_">
+		<g>
+			
+				<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="4.7495" y1="-2.1748" x2="20.8495" y2="-2.1748" gradientTransform="matrix(0.8 0 0 0.8 -5.9502 2.5)">
+				<stop  offset="0" style="stop-color:#000000"/>
+				<stop  offset="0.4902" style="stop-color:#0D0A0A;stop-opacity:0.6196"/>
+				<stop  offset="0.902" style="stop-color:#000000"/>
+			</linearGradient>
+			<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_1_);" d="M6.169-0.58l-0.6-0.2L4.53-0.3
+				C3.49-0.167,2.596-0.1,1.85-0.1c-0.454,0-1.253,0.133-2.4,0.4l-1.6,0.4c1.894,0.08,3.414,0.373,4.56,0.88
+				C3.476,2.007,4.53,2.247,5.57,2.3l0.36-1.8l1.4,1.72l0.72-0.2c0.506-0.16,0.88-0.36,1.12-0.6c0.374-0.347,0.8-0.68,1.28-1
+				c-1.04-0.427-1.96-0.667-2.76-0.72C7.183-0.327,6.676-0.42,6.169-0.58z"/>
+			<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#302E2A;" d="M1.01,0.28C2.285,0.129,3.738,0.069,5.37,0.1
+				c2.586,0.053,4.28,0.16,5.08,0.32C9.063-0.033,7.956-0.3,7.13-0.38C6.623-0.407,6.21-0.487,5.89-0.62L5.57-0.78
+				c-0.613,0.213-1.2,0.386-1.76,0.52L1.01,0.28z"/>
+			
+				<use xlink:href="#flash0.ai_Assets_x2F_Goth_x5F_Eyes_x2F__x3C_Path_x3E__x5F_1"  width="3.582" height="2.17" x="-0.035" y="-2.132" transform="matrix(0.8 0 0 0.8 1.25 -0.4502)" style="overflow:visible;opacity:0.25;enable-background:new    ;"/>
+			<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="-5.5127" y1="-0.8496" x2="15.8123" y2="-0.8496">
+				<stop  offset="0" style="stop-color:#000000"/>
+				<stop  offset="0.4902" style="stop-color:#0D0A0A;stop-opacity:0.498"/>
+				<stop  offset="0.902" style="stop-color:#000000"/>
+			</linearGradient>
+			<path style="fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_2_);" d="M1.95-1.7C2.617-2.133,3.2-2.183,3.7-1.85
+				c0.466,0.333,0.283,0.7-0.55,1.1c-0.867,0.367-1.5,0.383-1.9,0.05C0.983-0.933,1.217-1.267,1.95-1.7z M-2.15,0.7l1.6-0.4
+				c1.133-0.267,1.933-0.4,2.4-0.4c0.733,0,1.633-0.066,2.7-0.2l1-0.5l0.6,0.2C6.683-0.433,7.2-0.333,7.7-0.3
+				C8.5-0.233,9.417,0,10.45,0.4C9.483-0.233,8.767-0.733,8.3-1.1L6.95-2.4h-5C1.783-2.4,0.417-1.367-2.15,0.7z"/>
+			
+				<use xlink:href="#flash0.ai_Assets_x2F_Goth_x5F_Eyes_x2F__x3C_Path_x3E_"  width="1.576" height="1.345" x="-0.038" y="-1.3" transform="matrix(0.8 0 0 0.8 2.0498 -0.6001)" style="overflow:visible;opacity:0.6211;enable-background:new    ;"/>
+		</g>
+	</g>
+</symbol>
+<use xlink:href="#sideMouth"  width="12.601" height="4.7" x="-3.3" y="-2.75" transform="matrix(1 0 0 -1 204.2002 88.4502)" style="overflow:visible;"/>
+</svg>
